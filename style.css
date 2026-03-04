@@ -1,0 +1,47 @@
+body {
+    margin: 0;
+    background-color: #0f0f0f;
+    color: #00ff99;
+    font-family: 'Courier New', Courier, monospace;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    overflow: hidden;
+}
+
+.terminal-box {
+    background-color: #1a1a1a;
+    border: 2px solid #00ff99;
+    padding: 2rem;
+    max-width: 600px;
+    width: 90%;
+    box-shadow: 0 0 20px #00ff99;
+}
+
+.terminal-box h1 {
+    margin-top: 0;
+    font-size: 2rem;
+    color: #00ffcc;
+}
+
+.terminal-box p {
+    line-height: 1.6;
+}
+
+.prompt {
+    color: #00ff99;
+}
+
+.cursor {
+    display: inline-block;
+    width: 10px;
+    height: 1em;
+    background: #00ff99;
+    animation: blink 1s infinite;
+}
+
+@keyframes blink {
+    0%, 100% { opacity: 1; }
+    50% { opacity: 0; }
+}
